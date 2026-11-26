@@ -1,0 +1,6 @@
+{
+  "name": "TaleemAI - Your Personal AI Study Assistant",
+  "description": "Ask educational questions, understand difficult topics, practice with AI quizzes, and prepare for exams with TaleemAI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1192 @@
+{
+  "users": [
+    {
+      "id": "usr_demo_zainab",
+      "email": "demo@taleem.ai",
+      "passwordHash": "$2b$10$FzlE/4X7/LvErC9sYF1u3OSsL27OZkH3IHX4yNXp0VNFg4HDKR5Ou",
+      "name": "Zainab Ahmed",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Federal Board Exam 2026 & MDCAT",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 12,
+      "questionsAsked": 146,
+      "quizzesCompleted": 26,
+      "avgScore": 70,
+      "created_at": "2026-09-03T06:35:35.672Z",
+      "updated_at": "2026-10-03T07:05:00.315Z"
+    },
+    {
+      "id": "usr_1791009338855_vexc9",
+      "email": "ali.khan@test.com",
+      "passwordHash": "$2b$10$OyEUFALSQJEZ61usZAvffO7ptElTgYnyA19l6bBAUo4shhxIXD1gG",
+      "name": "Ali Khan (Updated)",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "O/A Levels",
+      "classLevel": "Matric (Class 9-10)",
+      "examGoal": "BISE Lahore 2026",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 0,
+      "quizzesCompleted": 0,
+      "avgScore": 0,
+      "created_at": "2026-10-03T06:35:38.855Z",
+      "updated_at": "2026-10-03T06:35:46.522Z",
+      "resetToken": null,
+      "resetTokenExpiry": null
+    },
+    {
+      "id": "usr_1791014356105_k0h4z",
+      "email": "test@qa.com",
+      "passwordHash": "$2b$10$WpFBFNBrVyN46uppCvAVGutwkB48q1N16VJgc17Z8pITPeNvFOQLe",
+      "name": "Tester",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Board Examinations",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 3,
+      "quizzesCompleted": 1,
+      "avgScore": 0,
+      "created_at": "2026-10-03T07:59:16.105Z",
+      "updated_at": "2026-10-03T07:59:21.760Z"
+    },
+    {
+      "id": "usr_1791015701020_o0xa8",
+      "email": "usera@test.com",
+      "passwordHash": "$2b$10$VtgUqtfXYNjSfSZOYhEB7.Ixf33EppjkfSahWWPF1wbhLNWmImsm.",
+      "name": "User A",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Board Examinations",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 1,
+      "quizzesCompleted": 0,
+      "avgScore": 0,
+      "created_at": "2026-10-03T08:21:41.020Z",
+      "updated_at": "2026-10-03T08:21:44.266Z"
+    },
+    {
+      "id": "usr_1791015701152_0i5lw",
+      "email": "userb@test.com",
+      "passwordHash": "$2b$10$hi.AGP93.te9P0aNrNkR9uoFy3Wra8RGB1J7Yl4HCM0yAsf8xhbNe",
+      "name": "User B",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Board Examinations",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 0,
+      "quizzesCompleted": 0,
+      "avgScore": 0,
+      "created_at": "2026-10-03T08:21:41.152Z",
+      "updated_at": "2026-10-03T08:21:41.152Z"
+    },
+    {
+      "id": "usr_1791015720215_frt9b",
+      "email": "usera2@test.com",
+      "passwordHash": "$2b$10$8f8fDFf/izSmU6ujxUsHLO/UGZDE1V89BSBTRXrQtJrcD0gIFtIx2",
+      "name": "User A",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Board Examinations",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 1,
+      "quizzesCompleted": 0,
+      "avgScore": 0,
+      "created_at": "2026-10-03T08:22:00.215Z",
+      "updated_at": "2026-10-03T08:22:02.548Z"
+    },
+    {
+      "id": "usr_1791015720353_s8rz4",
+      "email": "userb2@test.com",
+      "passwordHash": "$2b$10$cWK5n.hXyzQsb71qgYSMqeEVtQ4Ckc3Z6WRmv/wkzn3/44PLmzivO",
+      "name": "User B",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Board Examinations",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 0,
+      "quizzesCompleted": 0,
+      "avgScore": 0,
+      "created_at": "2026-10-03T08:22:00.353Z",
+      "updated_at": "2026-10-03T08:22:00.353Z"
+    },
+    {
+      "id": "usr_1791015738490_95tk3",
+      "email": "usera3@test.com",
+      "passwordHash": "$2b$10$z92na3gHlKiA5TkZNbpeG.kp9ogHz9x.q9zZj.nbSg7N.gx/vvngm",
+      "name": "User A",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Board Examinations",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 2,
+      "quizzesCompleted": 0,
+      "avgScore": 0,
+      "created_at": "2026-10-03T08:22:18.490Z",
+      "updated_at": "2026-10-03T08:22:44.890Z"
+    },
+    {
+      "id": "usr_1791015738635_kovbm",
+      "email": "userb3@test.com",
+      "passwordHash": "$2b$10$8j2EPnFKOaY.Du.nWxsA9.ooJro//OOZ4bmKbLk3CxtImjiIxxcRy",
+      "name": "User B",
+      "avatar": "",
+      "plan": "free",
+      "preferredLanguage": "en",
+      "curriculum": "FSc",
+      "classLevel": "Intermediate (FSc / FA / ICS)",
+      "examGoal": "Board Examinations",
+      "themePreference": "dark",
+      "streakAlerts": true,
+      "speechRate": "1.0x",
+      "streakDays": 1,
+      "questionsAsked": 0,
+      "quizzesCompleted": 0,
+      "avgScore": 0,
+      "created_at": "2026-10-03T08:22:18.635Z",
+      "updated_at": "2026-10-03T08:22:18.635Z"
+    }
+  ],
+  "meta": {
+    "version": 1,
+    "lastUpdated": "2026-10-03T08:22:44.893Z"
+  },
+  "quizzes": [
+    {
+      "id": "quiz-1791015764890-hbvfv",
+      "userId": "usr_1791015738490_95tk3",
+      "title": "Physics: Physics Core Mastery Quiz",
+      "subject": "Physics",
+      "topic": "Physics Core Mastery",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 3,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T08:22:44.890Z",
+      "questions": [
+        {
+          "id": "q-fb-1791015764890-0",
+          "question": "Which equation represents Newton's Second Law of Motion?",
+          "type": "mcq",
+          "options": [
+            "F = m × a",
+            "E = mc²",
+            "p = m × v",
+            "W = F × d"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Net force equals mass multiplied by acceleration (F = ma) in SI units of Newtons.",
+          "difficulty": "medium",
+          "topic": "Newton's Laws",
+          "subject": "Physics"
+        },
+        {
+          "id": "q-fb-1791015764890-1",
+          "question": "A ball is thrown horizontally from a cliff. Neglecting air resistance, its horizontal velocity:",
+          "type": "mcq",
+          "options": [
+            "Increases steadily",
+            "Decreases to zero",
+            "Remains constant",
+            "First decreases then increases"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Since no horizontal forces act on the projectile, ax = 0 and horizontal velocity vx remains constant.",
+          "difficulty": "medium",
+          "topic": "Projectile Motion",
+          "subject": "Physics"
+        },
+        {
+          "id": "q-fb-1791015764890-2",
+          "question": "What is the SI unit of electric potential difference (voltage)?",
+          "type": "mcq",
+          "options": [
+            "Ampere",
+            "Volt (Joule/Coulomb)",
+            "Ohm",
+            "Watt"
+          ],
+          "correctAnswer": 1,
+          "explanation": "One volt equals one joule of energy per coulomb of electric charge (1 V = 1 J/C).",
+          "difficulty": "medium",
+          "topic": "Current Electricity",
+          "subject": "Physics"
+        }
+      ]
+    },
+    {
+      "id": "quiz-1791015741971-ec1fn",
+      "userId": "usr_1791015738490_95tk3",
+      "title": "Biology: Biology Core Mastery Quiz",
+      "subject": "Biology",
+      "topic": "Biology Core Mastery",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 3,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T08:22:21.971Z",
+      "questions": [
+        {
+          "id": "q-fb-1791015741971-0",
+          "question": "Which organelle is considered the powerhouse of eukaryotic cells?",
+          "type": "mcq",
+          "options": [
+            "Chloroplast",
+            "Mitochondria",
+            "Ribosome",
+            "Endoplasmic Reticulum"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mitochondria produce cellular ATP through oxidative phosphorylation during aerobic cellular respiration.",
+          "difficulty": "medium",
+          "topic": "Cell Biology",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791015741971-1",
+          "question": "During which phase of meiosis does crossing over take place between homologous chromosomes?",
+          "type": "mcq",
+          "options": [
+            "Prophase I (Pachytene)",
+            "Metaphase I",
+            "Anaphase II",
+            "Telophase I"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Crossing over and chiasmata formation occur specifically during the pachytene sub-stage of Prophase I.",
+          "difficulty": "medium",
+          "topic": "Genetics & Cell Division",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791015741971-2",
+          "question": "What gas is evolved during the photolysis of water in the light reaction of photosynthesis?",
+          "type": "mcq",
+          "options": [
+            "Carbon Dioxide",
+            "Oxygen (O₂)",
+            "Nitrogen",
+            "Methane"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Water splitting at Photosystem II produces oxygen gas as an essential byproduct.",
+          "difficulty": "medium",
+          "topic": "Photosynthesis",
+          "subject": "Biology"
+        }
+      ]
+    },
+    {
+      "id": "quiz-1791015722547-3ulpb",
+      "userId": "usr_1791015720215_frt9b",
+      "title": "Biology: Biology Core Mastery Quiz",
+      "subject": "Biology",
+      "topic": "Biology Core Mastery",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 3,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T08:22:02.547Z",
+      "questions": [
+        {
+          "id": "q-fb-1791015722547-0",
+          "question": "Which organelle is considered the powerhouse of eukaryotic cells?",
+          "type": "mcq",
+          "options": [
+            "Chloroplast",
+            "Mitochondria",
+            "Ribosome",
+            "Endoplasmic Reticulum"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mitochondria produce cellular ATP through oxidative phosphorylation during aerobic cellular respiration.",
+          "difficulty": "medium",
+          "topic": "Cell Biology",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791015722547-1",
+          "question": "During which phase of meiosis does crossing over take place between homologous chromosomes?",
+          "type": "mcq",
+          "options": [
+            "Prophase I (Pachytene)",
+            "Metaphase I",
+            "Anaphase II",
+            "Telophase I"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Crossing over and chiasmata formation occur specifically during the pachytene sub-stage of Prophase I.",
+          "difficulty": "medium",
+          "topic": "Genetics & Cell Division",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791015722547-2",
+          "question": "What gas is evolved during the photolysis of water in the light reaction of photosynthesis?",
+          "type": "mcq",
+          "options": [
+            "Carbon Dioxide",
+            "Oxygen (O₂)",
+            "Nitrogen",
+            "Methane"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Water splitting at Photosystem II produces oxygen gas as an essential byproduct.",
+          "difficulty": "medium",
+          "topic": "Photosynthesis",
+          "subject": "Biology"
+        }
+      ]
+    },
+    {
+      "id": "quiz-1791015704264-uqv50",
+      "userId": "usr_1791015701020_o0xa8",
+      "title": "Biology: Biology Core Mastery Quiz",
+      "subject": "Biology",
+      "topic": "Biology Core Mastery",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 3,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T08:21:44.264Z",
+      "questions": [
+        {
+          "id": "q-fb-1791015704264-0",
+          "question": "Which organelle is considered the powerhouse of eukaryotic cells?",
+          "type": "mcq",
+          "options": [
+            "Chloroplast",
+            "Mitochondria",
+            "Ribosome",
+            "Endoplasmic Reticulum"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mitochondria produce cellular ATP through oxidative phosphorylation during aerobic cellular respiration.",
+          "difficulty": "medium",
+          "topic": "Cell Biology",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791015704264-1",
+          "question": "During which phase of meiosis does crossing over take place between homologous chromosomes?",
+          "type": "mcq",
+          "options": [
+            "Prophase I (Pachytene)",
+            "Metaphase I",
+            "Anaphase II",
+            "Telophase I"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Crossing over and chiasmata formation occur specifically during the pachytene sub-stage of Prophase I.",
+          "difficulty": "medium",
+          "topic": "Genetics & Cell Division",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791015704264-2",
+          "question": "What gas is evolved during the photolysis of water in the light reaction of photosynthesis?",
+          "type": "mcq",
+          "options": [
+            "Carbon Dioxide",
+            "Oxygen (O₂)",
+            "Nitrogen",
+            "Methane"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Water splitting at Photosystem II produces oxygen gas as an essential byproduct.",
+          "difficulty": "medium",
+          "topic": "Photosynthesis",
+          "subject": "Biology"
+        }
+      ]
+    },
+    {
+      "id": "quiz-1791014361759-rshro",
+      "userId": "usr_1791014356105_k0h4z",
+      "title": "Physics: Physics Core Mastery Quiz",
+      "subject": "Physics",
+      "topic": "Physics Core Mastery",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 5,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T07:59:21.759Z",
+      "questions": [
+        {
+          "id": "q-fb-1791014361759-0",
+          "question": "Which equation represents Newton's Second Law of Motion?",
+          "type": "mcq",
+          "options": [
+            "F = m × a",
+            "E = mc²",
+            "p = m × v",
+            "W = F × d"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Net force equals mass multiplied by acceleration (F = ma) in SI units of Newtons.",
+          "difficulty": "medium",
+          "topic": "Newton's Laws",
+          "subject": "Physics"
+        },
+        {
+          "id": "q-fb-1791014361759-1",
+          "question": "A ball is thrown horizontally from a cliff. Neglecting air resistance, its horizontal velocity:",
+          "type": "mcq",
+          "options": [
+            "Increases steadily",
+            "Decreases to zero",
+            "Remains constant",
+            "First decreases then increases"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Since no horizontal forces act on the projectile, ax = 0 and horizontal velocity vx remains constant.",
+          "difficulty": "medium",
+          "topic": "Projectile Motion",
+          "subject": "Physics"
+        },
+        {
+          "id": "q-fb-1791014361759-2",
+          "question": "What is the SI unit of electric potential difference (voltage)?",
+          "type": "mcq",
+          "options": [
+            "Ampere",
+            "Volt (Joule/Coulomb)",
+            "Ohm",
+            "Watt"
+          ],
+          "correctAnswer": 1,
+          "explanation": "One volt equals one joule of energy per coulomb of electric charge (1 V = 1 J/C).",
+          "difficulty": "medium",
+          "topic": "Current Electricity",
+          "subject": "Physics"
+        },
+        {
+          "id": "q-fb-1791014361759-3",
+          "question": "Two vectors of equal magnitude are perpendicular to each other. Their scalar (dot) product is:",
+          "type": "mcq",
+          "options": [
+            "Zero",
+            "Unity",
+            "Equal to square of magnitude",
+            "Negative"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Dot product is A · B = |A||B| cos(90°). Since cos(90°) = 0, the scalar product is zero.",
+          "difficulty": "medium",
+          "topic": "Vectors & Equilibrium",
+          "subject": "Physics"
+        },
+        {
+          "id": "q-fb-1791014361759-4",
+          "question": "What phenomenon occurs when light bends as it passes from air into water?",
+          "type": "mcq",
+          "options": [
+            "Refraction",
+            "Total Internal Reflection",
+            "Diffraction",
+            "Polarization"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Refraction is the bending of light caused by a change in speed between differing optical media.",
+          "difficulty": "medium",
+          "topic": "Geometrical Optics",
+          "subject": "Physics"
+        }
+      ]
+    },
+    {
+      "id": "quiz-1791014360611-07nzw",
+      "userId": "usr_1791014356105_k0h4z",
+      "title": "Biology: Biology Core Mastery Quiz",
+      "subject": "Biology",
+      "topic": "Biology Core Mastery",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 5,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T07:59:20.611Z",
+      "questions": [
+        {
+          "id": "q-fb-1791014360611-0",
+          "question": "Which organelle is considered the powerhouse of eukaryotic cells?",
+          "type": "mcq",
+          "options": [
+            "Chloroplast",
+            "Mitochondria",
+            "Ribosome",
+            "Endoplasmic Reticulum"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mitochondria produce cellular ATP through oxidative phosphorylation during aerobic cellular respiration.",
+          "difficulty": "medium",
+          "topic": "Cell Biology",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791014360611-1",
+          "question": "During which phase of meiosis does crossing over take place between homologous chromosomes?",
+          "type": "mcq",
+          "options": [
+            "Prophase I (Pachytene)",
+            "Metaphase I",
+            "Anaphase II",
+            "Telophase I"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Crossing over and chiasmata formation occur specifically during the pachytene sub-stage of Prophase I.",
+          "difficulty": "medium",
+          "topic": "Genetics & Cell Division",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791014360611-2",
+          "question": "What gas is evolved during the photolysis of water in the light reaction of photosynthesis?",
+          "type": "mcq",
+          "options": [
+            "Carbon Dioxide",
+            "Oxygen (O₂)",
+            "Nitrogen",
+            "Methane"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Water splitting at Photosystem II produces oxygen gas as an essential byproduct.",
+          "difficulty": "medium",
+          "topic": "Photosynthesis",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791014360611-3",
+          "question": "Which enzyme is responsible for catalyzing carbon fixation in the Calvin cycle?",
+          "type": "mcq",
+          "options": [
+            "DNA Polymerase",
+            "RuBisCO",
+            "Amylase",
+            "ATP Synthase"
+          ],
+          "correctAnswer": 1,
+          "explanation": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase) fixes atmospheric CO₂ into 3-PGA.",
+          "difficulty": "medium",
+          "topic": "Bioenergetics",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791014360611-4",
+          "question": "What is the structural unit of nucleic acids (DNA and RNA)?",
+          "type": "mcq",
+          "options": [
+            "Amino Acid",
+            "Nucleotide",
+            "Fatty Acid",
+            "Monosaccharide"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A nucleotide comprises a nitrogenous base, a pentose sugar, and a phosphate group.",
+          "difficulty": "medium",
+          "topic": "Molecular Biology",
+          "subject": "Biology"
+        }
+      ]
+    },
+    {
+      "id": "quiz-1791011099780-lylrm",
+      "userId": "usr_demo_zainab",
+      "title": "Biology: Photosynthesis & Cellular Respiration Quiz",
+      "subject": "Biology",
+      "topic": "Photosynthesis & Cellular Respiration",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 5,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T07:04:59.780Z",
+      "questions": [
+        {
+          "id": "q-fb-1791011099779-0",
+          "question": "Which organelle is considered the powerhouse of eukaryotic cells?",
+          "type": "mcq",
+          "options": [
+            "Chloroplast",
+            "Mitochondria",
+            "Ribosome",
+            "Endoplasmic Reticulum"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Mitochondria produce cellular ATP through oxidative phosphorylation during aerobic cellular respiration.",
+          "difficulty": "medium",
+          "topic": "Cell Biology",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791011099780-1",
+          "question": "During which phase of meiosis does crossing over take place between homologous chromosomes?",
+          "type": "mcq",
+          "options": [
+            "Prophase I (Pachytene)",
+            "Metaphase I",
+            "Anaphase II",
+            "Telophase I"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Crossing over and chiasmata formation occur specifically during the pachytene sub-stage of Prophase I.",
+          "difficulty": "medium",
+          "topic": "Genetics & Cell Division",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791011099780-2",
+          "question": "What gas is evolved during the photolysis of water in the light reaction of photosynthesis?",
+          "type": "mcq",
+          "options": [
+            "Carbon Dioxide",
+            "Oxygen (O₂)",
+            "Nitrogen",
+            "Methane"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Water splitting at Photosystem II produces oxygen gas as an essential byproduct.",
+          "difficulty": "medium",
+          "topic": "Photosynthesis",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791011099780-3",
+          "question": "Which enzyme is responsible for catalyzing carbon fixation in the Calvin cycle?",
+          "type": "mcq",
+          "options": [
+            "DNA Polymerase",
+            "RuBisCO",
+            "Amylase",
+            "ATP Synthase"
+          ],
+          "correctAnswer": 1,
+          "explanation": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase) fixes atmospheric CO₂ into 3-PGA.",
+          "difficulty": "medium",
+          "topic": "Bioenergetics",
+          "subject": "Biology"
+        },
+        {
+          "id": "q-fb-1791011099780-4",
+          "question": "What is the structural unit of nucleic acids (DNA and RNA)?",
+          "type": "mcq",
+          "options": [
+            "Amino Acid",
+            "Nucleotide",
+            "Fatty Acid",
+            "Monosaccharide"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A nucleotide comprises a nitrogenous base, a pentose sugar, and a phosphate group.",
+          "difficulty": "medium",
+          "topic": "Molecular Biology",
+          "subject": "Biology"
+        }
+      ]
+    },
+    {
+      "id": "quiz-1791011034718-5j6l4",
+      "userId": "usr_demo_zainab",
+      "title": "Mathematics: Quadratic Equations Quiz",
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Quadratic Equations",
+      "difficulty": "medium",
+      "language": "English",
+      "questionCount": 5,
+      "questionType": "mcq",
+      "timerEnabled": true,
+      "durationMinutes": 10,
+      "createdAt": "2026-10-03T07:03:54.718Z",
+      "questions": [
+        {
+          "id": "q-fb-1791011034718-0",
+          "question": "What is the discriminant of the quadratic equation ax² + bx + c = 0?",
+          "type": "mcq",
+          "options": [
+            "b² - 4ac",
+            "b² + 4ac",
+            "-b ± √(4ac)",
+            "4ac - b²"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The discriminant Δ = b² - 4ac determines the nature of the roots.",
+          "difficulty": "medium",
+          "topic": "Quadratic Equations",
+          "subject": "Mathematics"
+        },
+        {
+          "id": "q-fb-1791011034718-1",
+          "question": "If the roots of a quadratic equation are real and equal, the discriminant must be:",
+          "type": "mcq",
+          "options": [
+            "Greater than 0",
+            "Less than 0",
+            "Equal to 0",
+            "Complex"
+          ],
+          "correctAnswer": 2,
+          "explanation": "When b² - 4ac = 0, both roots equal -b / (2a) (single repeated real root).",
+          "difficulty": "medium",
+          "topic": "Quadratic Equations",
+          "subject": "Mathematics"
+        },
+        {
+          "id": "q-fb-1791011034718-2",
+          "question": "What is the derivative of sin(x) with respect to x?",
+          "type": "mcq",
+          "options": [
+            "cos(x)",
+            "-cos(x)",
+            "tan(x)",
+            "sec²(x)"
+          ],
+          "correctAnswer": 0,
+          "explanation": "d/dx [sin(x)] = cos(x) by standard calculus differentiation rules.",
+          "difficulty": "medium",
+          "topic": "Calculus & Derivatives",
+          "subject": "Mathematics"
+        },
+        {
+          "id": "q-fb-1791011034718-3",
+          "question": "What is the value of i⁴ where i is the imaginary unit √(-1)?",
+          "type": "mcq",
+          "options": [
+            "-1",
+            "1",
+            "i",
+            "-i"
+          ],
+          "correctAnswer": 1,
+          "explanation": "i² = -1, hence i⁴ = (i²)² = (-1)² = 1.",
+          "difficulty": "medium",
+          "topic": "Complex Numbers",
+          "subject": "Mathematics"
+        },
+        {
+          "id": "q-fb-1791011034718-4",
+          "question": "What is the determinant of a 2x2 identity matrix [ [1, 0], [0, 1] ]?",
+          "type": "mcq",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "-1"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Determinant = (1)(1) - (0)(0) = 1.",
+          "difficulty": "medium",
+          "topic": "Matrices & Determinants",
+          "subject": "Mathematics"
+        }
+      ]
+    }
+  ],
+  "quizAttempts": [
+    {
+      "id": "att-1791014360628-x0qtw",
+      "quizId": "quiz-1791014360611-07nzw",
+      "userId": "usr_1791014356105_k0h4z",
+      "quizTitle": "Biology: Biology Core Mastery Quiz",
+      "subject": "Biology",
+      "score": 0,
+      "totalQuestions": 5,
+      "percentage": 0,
+      "correct": 0,
+      "wrong": 0,
+      "unanswered": 5,
+      "timeUsedSeconds": 10,
+      "difficultyBreakdown": {
+        "easy": {
+          "correct": 0,
+          "total": 0
+        },
+        "medium": {
+          "correct": 0,
+          "total": 5
+        },
+        "hard": {
+          "correct": 0,
+          "total": 0
+        }
+      },
+      "topicPerformance": [
+        {
+          "topic": "Cell Biology",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        },
+        {
+          "topic": "Genetics & Cell Division",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        },
+        {
+          "topic": "Photosynthesis",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        },
+        {
+          "topic": "Bioenergetics",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        },
+        {
+          "topic": "Molecular Biology",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        }
+      ],
+      "answers": [
+        {
+          "questionId": "q-fb-1791014360611-0",
+          "question": "Which organelle is considered the powerhouse of eukaryotic cells?",
+          "selectedAnswer": null,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "explanation": "Mitochondria produce cellular ATP through oxidative phosphorylation during aerobic cellular respiration.",
+          "topic": "Cell Biology",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791014360611-1",
+          "question": "During which phase of meiosis does crossing over take place between homologous chromosomes?",
+          "selectedAnswer": null,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "explanation": "Crossing over and chiasmata formation occur specifically during the pachytene sub-stage of Prophase I.",
+          "topic": "Genetics & Cell Division",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791014360611-2",
+          "question": "What gas is evolved during the photolysis of water in the light reaction of photosynthesis?",
+          "selectedAnswer": null,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "explanation": "Water splitting at Photosystem II produces oxygen gas as an essential byproduct.",
+          "topic": "Photosynthesis",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791014360611-3",
+          "question": "Which enzyme is responsible for catalyzing carbon fixation in the Calvin cycle?",
+          "selectedAnswer": null,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "explanation": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase) fixes atmospheric CO₂ into 3-PGA.",
+          "topic": "Bioenergetics",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791014360611-4",
+          "question": "What is the structural unit of nucleic acids (DNA and RNA)?",
+          "selectedAnswer": null,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "explanation": "A nucleotide comprises a nitrogenous base, a pentose sugar, and a phosphate group.",
+          "topic": "Molecular Biology",
+          "subject": "Biology",
+          "difficulty": "medium"
+        }
+      ],
+      "completedAt": "2026-10-03T07:59:20.628Z"
+    },
+    {
+      "id": "att-1791011099812-p1vp3",
+      "quizId": "quiz-1791011099780-lylrm",
+      "userId": "usr_demo_zainab",
+      "quizTitle": "Biology: Photosynthesis & Cellular Respiration Quiz",
+      "subject": "Biology",
+      "score": 4,
+      "totalQuestions": 5,
+      "percentage": 80,
+      "correct": 4,
+      "wrong": 1,
+      "unanswered": 0,
+      "timeUsedSeconds": 120,
+      "difficultyBreakdown": {
+        "easy": {
+          "correct": 0,
+          "total": 0
+        },
+        "medium": {
+          "correct": 4,
+          "total": 5
+        },
+        "hard": {
+          "correct": 0,
+          "total": 0
+        }
+      },
+      "topicPerformance": [
+        {
+          "topic": "Cell Biology",
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100
+        },
+        {
+          "topic": "Genetics & Cell Division",
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100
+        },
+        {
+          "topic": "Photosynthesis",
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100
+        },
+        {
+          "topic": "Bioenergetics",
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100
+        },
+        {
+          "topic": "Molecular Biology",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        }
+      ],
+      "answers": [
+        {
+          "questionId": "q-fb-1791011099779-0",
+          "question": "Which organelle is considered the powerhouse of eukaryotic cells?",
+          "selectedAnswer": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "explanation": "Mitochondria produce cellular ATP through oxidative phosphorylation during aerobic cellular respiration.",
+          "topic": "Cell Biology",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011099780-1",
+          "question": "During which phase of meiosis does crossing over take place between homologous chromosomes?",
+          "selectedAnswer": 0,
+          "correctAnswer": 0,
+          "isCorrect": true,
+          "explanation": "Crossing over and chiasmata formation occur specifically during the pachytene sub-stage of Prophase I.",
+          "topic": "Genetics & Cell Division",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011099780-2",
+          "question": "What gas is evolved during the photolysis of water in the light reaction of photosynthesis?",
+          "selectedAnswer": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "explanation": "Water splitting at Photosystem II produces oxygen gas as an essential byproduct.",
+          "topic": "Photosynthesis",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011099780-3",
+          "question": "Which enzyme is responsible for catalyzing carbon fixation in the Calvin cycle?",
+          "selectedAnswer": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "explanation": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase) fixes atmospheric CO₂ into 3-PGA.",
+          "topic": "Bioenergetics",
+          "subject": "Biology",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011099780-4",
+          "question": "What is the structural unit of nucleic acids (DNA and RNA)?",
+          "selectedAnswer": 0,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "explanation": "A nucleotide comprises a nitrogenous base, a pentose sugar, and a phosphate group.",
+          "topic": "Molecular Biology",
+          "subject": "Biology",
+          "difficulty": "medium"
+        }
+      ],
+      "completedAt": "2026-10-03T07:04:59.812Z"
+    },
+    {
+      "id": "att-1791011034728-t6yq0",
+      "quizId": "quiz-1791011034718-5j6l4",
+      "userId": "usr_demo_zainab",
+      "quizTitle": "Mathematics: Quadratic Equations Quiz",
+      "subject": "Mathematics",
+      "score": 3,
+      "totalQuestions": 5,
+      "percentage": 60,
+      "correct": 3,
+      "wrong": 2,
+      "unanswered": 0,
+      "timeUsedSeconds": 145,
+      "difficultyBreakdown": {
+        "easy": {
+          "correct": 0,
+          "total": 0
+        },
+        "medium": {
+          "correct": 3,
+          "total": 5
+        },
+        "hard": {
+          "correct": 0,
+          "total": 0
+        }
+      },
+      "topicPerformance": [
+        {
+          "topic": "Quadratic Equations",
+          "correct": 2,
+          "total": 2,
+          "accuracy": 100
+        },
+        {
+          "topic": "Calculus & Derivatives",
+          "correct": 1,
+          "total": 1,
+          "accuracy": 100
+        },
+        {
+          "topic": "Complex Numbers",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        },
+        {
+          "topic": "Matrices & Determinants",
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0
+        }
+      ],
+      "answers": [
+        {
+          "questionId": "q-fb-1791011034718-0",
+          "question": "What is the discriminant of the quadratic equation ax² + bx + c = 0?",
+          "selectedAnswer": 0,
+          "correctAnswer": 0,
+          "isCorrect": true,
+          "explanation": "The discriminant Δ = b² - 4ac determines the nature of the roots.",
+          "topic": "Quadratic Equations",
+          "subject": "Mathematics",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011034718-1",
+          "question": "If the roots of a quadratic equation are real and equal, the discriminant must be:",
+          "selectedAnswer": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "explanation": "When b² - 4ac = 0, both roots equal -b / (2a) (single repeated real root).",
+          "topic": "Quadratic Equations",
+          "subject": "Mathematics",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011034718-2",
+          "question": "What is the derivative of sin(x) with respect to x?",
+          "selectedAnswer": 0,
+          "correctAnswer": 0,
+          "isCorrect": true,
+          "explanation": "d/dx [sin(x)] = cos(x) by standard calculus differentiation rules.",
+          "topic": "Calculus & Derivatives",
+          "subject": "Mathematics",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011034718-3",
+          "question": "What is the value of i⁴ where i is the imaginary unit √(-1)?",
+          "selectedAnswer": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "explanation": "i² = -1, hence i⁴ = (i²)² = (-1)² = 1.",
+          "topic": "Complex Numbers",
+          "subject": "Mathematics",
+          "difficulty": "medium"
+        },
+        {
+          "questionId": "q-fb-1791011034718-4",
+          "question": "What is the determinant of a 2x2 identity matrix [ [1, 0], [0, 1] ]?",
+          "selectedAnswer": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "explanation": "Determinant = (1)(1) - (0)(0) = 1.",
+          "topic": "Matrices & Determinants",
+          "subject": "Mathematics",
+          "difficulty": "medium"
+        }
+      ],
+      "completedAt": "2026-10-03T07:03:54.728Z"
+    }
+  ]
+}
